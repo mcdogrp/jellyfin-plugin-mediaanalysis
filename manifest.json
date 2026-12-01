@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "8c48273c-70f1-4265-a59a-e2826498882a",
+    "name": "Media Analysis",
+    "description": "Analyzes every movie, episode, music track, audiobook and book in your libraries: resolution, codecs, HDR, audio, subtitles, storage, and a list of problems to fix, with CSV export.",
+    "overview": "Full technical and metadata analysis of every library",
+    "owner": "McDonaldGroup",
+    "category": "General",
+    "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-mediaanalysis/main/assets/thumb.jpg",
+    "versions": [
+      {
+        "version": "1.0.5.0",
+        "changelog": "First public release for Jellyfin 12.x",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-mediaanalysis/main/releases/media-analysis_1.0.5.0.zip",
+        "checksum": "88d1d4af5e393272093cd7e72523c256",
+        "timestamp": "2026-12-01T15:06:00Z"
+      }
+    ]
+  }
+]
