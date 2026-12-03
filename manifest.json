@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-mediaanalysis/main/assets/thumb.jpg",
     "versions": [
       {
+        "version": "1.0.8.0",
+        "changelog": "Duplicates: Keep / Delete choice on every copy, including 'Needs review' groups; keeping one marks the other for deletion; nothing is deleted until Apply Deletions",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-mediaanalysis/main/releases/media-analysis_1.0.8.0.zip",
+        "checksum": "f335ba30891f65bf1851918e1fd2e233",
+        "timestamp": "2026-12-03T11:55:00Z"
+      },
+      {
         "version": "1.0.7.0",
         "changelog": "Duplicates tab with quality comparison and deletion of lower-quality copies; green Fix / Fix All buttons; missing posters downloaded from TMDb; TMDb match picker for unmatched titles; opt-in automatic updates",
         "targetAbi": "12.4.0.0",

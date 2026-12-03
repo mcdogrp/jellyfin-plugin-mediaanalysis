@@ -8,8 +8,8 @@ Media Analysis looks at every movie, episode, music track, audiobook and book in
 - **Audio & subtitles** — codecs (incl. Atmos and DTS-HD MA), channel layouts, languages, subtitle coverage and formats.
 - **Music & books** — formats, lossless vs lossy quality tiers and sample rates.
 - **Storage** — space by library, type and codec, with the largest and highest-bitrate files.
-- **Duplicates** — compares every copy's resolution, HDR, codec, bitrate and audio side by side, and proposes deleting the lower-quality copy only when the copies are confirmed identical (same id, same running time, no edition differences).
-- **One-click fixes** — green Fix / Fix All buttons delete confirmed duplicate copies, remove missing files from the library, download missing posters from TMDb, and let you pick the right TMDb match for unmatched titles. Every item is re-checked before anything changes.
+- **Duplicates** — compares every copy's resolution, HDR, codec, bitrate and audio side by side. Choose Keep or Delete for each copy (confirmed duplicates come pre-filled with the lower-quality copy marked Delete), then press Apply Deletions.
+- **One-click fixes** — green Fix / Fix All buttons remove missing files from the library, download missing posters from TMDb, and let you pick the right TMDb match for unmatched titles. Every item is re-checked before anything changes.
 - **Issues** — 18 checks including missing files, unprobed files, duplicate movies and episodes, unmatched metadata, missing posters, episodes without numbers, no audio in your language, legacy codecs and low resolution. Filter, click through to the item, and export to CSV.
 
 Every breakdown can be measured by item count, storage or runtime. The analysis reads what Jellyfin already knows about each file, so it never re-probes or changes your media.
