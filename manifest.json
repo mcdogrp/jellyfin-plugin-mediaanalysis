@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-mediaanalysis/main/assets/thumb.jpg",
     "versions": [
       {
+        "version": "1.0.7.0",
+        "changelog": "Duplicates tab with quality comparison and deletion of lower-quality copies; green Fix / Fix All buttons; missing posters downloaded from TMDb; TMDb match picker for unmatched titles; opt-in automatic updates",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/mcdogrp/jellyfin-plugin-mediaanalysis/main/releases/media-analysis_1.0.7.0.zip",
+        "checksum": "9d60f3009c41b3936ac4a0bbc008b6ed",
+        "timestamp": "2026-12-03T00:05:00Z"
+      },
+      {
         "version": "1.0.5.0",
         "changelog": "First public release for Jellyfin 12.x",
         "targetAbi": "12.4.0.0",
